@@ -1,4 +1,5 @@
 #buat pin extractor pakai puisi
+#build a pin extractor dari python curriculum freecodecamp bagian loops and sequences
 
 def pin_extractor(puisi):
     secret_codes = []
